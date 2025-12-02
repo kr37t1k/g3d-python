@@ -5,7 +5,6 @@ Demonstration of G3D model loader with GUI
 
 import sys
 import os
-sys.path.append('/workspace')
 
 from g3d_model_loader import G3DRenderer, ShapeGenerator
 

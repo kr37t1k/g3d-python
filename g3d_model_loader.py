@@ -708,7 +708,8 @@ def main():
     print("- ESC: Quit")
     print()
     print("Default cube loaded. Press 'L' to load a 3D model file (glTF or OBJ format)")
-    
+    print("\n\nNow working only glTF format")
+
     renderer.run()
 
 

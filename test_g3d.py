@@ -40,12 +40,12 @@ f 1//1 2//1 3//1
 """
     
     # Write to a temporary file for testing
-    with open('/workspace/test_triangle.obj', 'w') as f:
+    with open('test_triangle.obj', 'w') as f:
         f.write(obj_content)
     
     # Load the OBJ file
     try:
-        triangle_id = loader.load_obj('/workspace/test_triangle.obj')
+        triangle_id = loader.load_obj('test_triangle.obj')
         print(f"✓ Loaded OBJ model: {triangle_id}")
         
         # Check the loaded model
@@ -60,8 +60,8 @@ f 1//1 2//1 3//1
         print(f"✗ Error loading OBJ: {e}")
     
     # Clean up
-    if os.path.exists('/workspace/test_triangle.obj'):
-        os.remove('/workspace/test_triangle.obj')
+    if os.path.exists('test_triangle.obj'):
+        os.remove('test_triangle.obj')
     
     print("\n✓ All tests passed!")
 
